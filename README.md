@@ -28,3 +28,7 @@ SV02,Tran Binh,9.0,8.5
 SV03,Le Cuong,6.0,6.5
 SV04,Pham Dung,4.5,4.0
 SV05,Hoang Em,7.5,8.0
+
+## Tác giả
+- Họ tên: Bùi Hoàng Dương
+- Mã sinh viên: 2400387
